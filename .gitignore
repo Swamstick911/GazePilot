@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# User Configuration & Secrets
+gazepilot_config.json
+
+# Media
+temp_view.jpg
+
+# IDE / System
+.DS_Store
+.vscode/
+.idea/
