@@ -13,7 +13,7 @@ gazepilot_config.json
 # Media
 temp_view.jpg
 
-# IDE / System
+# IDE / System 
 .DS_Store
 .vscode/
 .idea/

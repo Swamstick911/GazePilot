@@ -1,0 +1,30 @@
+{
+    "mode": "head",
+    "common": {
+        "camera_index": 0,
+        "monitor_count": 1
+    },
+    "hand_settings": {
+        "smoothness": 0.5,
+        "scroll_speed": 2.5,
+        "click_threshold": 0.045,
+        "show_skeleton": true
+    },
+    "head_settings": {
+        "sensitivity_x": 3000,
+        "sensitivity_y": 2000,
+        "deadzone": 2.0,
+        "smoothing_factor": 0.5,
+        "safe_box_ratio": 0.75,
+        "mouth_click_threshold": 0.3,
+        "blink_time_threshold": 0.3,
+        "smile_threshold": 0.5,
+        "eyebrow_threshold": 0.06,
+        "calibration": {
+            "yaw_center": 0.0,
+            "pitch_center": 0.0,
+            "yaw_range": 0.5,
+            "pitch_range": 0.3
+        }
+    }
+}
