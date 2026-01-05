@@ -9,6 +9,7 @@ __pycache__/
 
 # User Configuration & Secrets
 gazepilot_config.json
+gazepilot_config_v2.json
 
 # Media
 temp_view.jpg
@@ -17,3 +18,4 @@ temp_view.jpg
 .DS_Store
 .vscode/
 .idea/
+
